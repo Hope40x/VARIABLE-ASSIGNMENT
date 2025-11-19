@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Assignment</title>
+</head>
+<body>
+    <p id="personName"></p>
+    <p id="personAge"></p>
+    <p id="personHobby"></p>
+
+    <p id="message">Not clicked yet</p>
+    <button id="btn">Click here</button>
+
+    <script>
+        let name = "Ann";
+        let age = "15 years old";
+        let hobby = "Badminton";
+
+        document.getElementById("personName").textContent = "Name: " + name;
+        document.getElementById("personAge").textContent = "Age: " + age;
+        document.getElementById("personHobby").textContent = "Hobby: " + hobby;
+
+        
+        let greeting = "Hello";  
+        let studentName = "Student";  
+        console.log(greeting + " " + studentName);
+        
+        document.getElementById("btn").addEventListener("click", function () {
+            document.getElementById("message").textContent = "Button clicked.";
+        });
+    </script>
+</body>
+</html>
